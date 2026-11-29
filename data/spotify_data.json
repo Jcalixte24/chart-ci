@@ -473,15 +473,15 @@
     },
     {
       "pos": 18,
-      "title": "RÉSONANCE",
-      "artist": "Josey",
+      "title": "DIYILEM & BAZARHOFF : GENIUS",
+      "artist": "Didi B",
       "type": "Album",
       "mov": "="
     },
     {
       "pos": 19,
-      "title": "DIYILEM & BAZARHOFF : GENIUS",
-      "artist": "Didi B",
+      "title": "RÉSONANCE",
+      "artist": "Josey",
       "type": "Album",
       "mov": "="
     },
@@ -515,15 +515,15 @@
     },
     {
       "pos": 24,
-      "title": "74Block",
-      "artist": "LA B7",
+      "title": "Formule 7",
+      "artist": "Fally Ipupa",
       "type": "Album",
       "mov": "="
     },
     {
       "pos": 25,
-      "title": "Formule 7",
-      "artist": "Fally Ipupa",
+      "title": "74Block",
+      "artist": "LA B7",
       "type": "Album",
       "mov": "="
     },
@@ -536,15 +536,15 @@
     },
     {
       "pos": 27,
-      "title": "M.I.L.S 3",
+      "title": "M.I.L.S 4 (Deluxe Edition)",
       "artist": "Ninho",
       "type": "Album",
       "mov": "="
     },
     {
       "pos": 28,
-      "title": "Youyou Oplus",
-      "artist": "Ks Bloom",
+      "title": "M.I.L.S 3",
+      "artist": "Ninho",
       "type": "Album",
       "mov": "="
     },
@@ -557,15 +557,15 @@
     },
     {
       "pos": 30,
-      "title": "M.I.L.S 4 (Deluxe Edition)",
-      "artist": "Ninho",
+      "title": "Poison Ou Antidote",
+      "artist": "Dadju",
       "type": "Album",
       "mov": "="
     },
     {
       "pos": 31,
-      "title": "Poison Ou Antidote",
-      "artist": "Dadju",
+      "title": "Youyou Oplus",
+      "artist": "Ks Bloom",
       "type": "Album",
       "mov": "="
     },
@@ -620,15 +620,15 @@
     },
     {
       "pos": 39,
-      "title": "LVDG PACK 2",
-      "artist": "TRK.",
+      "title": "FREELYM",
+      "artist": "døpelym",
       "type": "Album",
       "mov": "="
     },
     {
       "pos": 40,
-      "title": "FREELYM",
-      "artist": "døpelym",
+      "title": "LVDG PACK 2",
+      "artist": "TRK.",
       "type": "Album",
       "mov": "="
     },
@@ -669,15 +669,15 @@
     },
     {
       "pos": 46,
-      "title": "MDMG",
-      "artist": "jam$co",
+      "title": "Comme prévu",
+      "artist": "Ninho",
       "type": "Album",
       "mov": "="
     },
     {
       "pos": 47,
-      "title": "Comme prévu",
-      "artist": "Ninho",
+      "title": "MDMG",
+      "artist": "jam$co",
       "type": "Album",
       "mov": "="
     },
@@ -802,13 +802,13 @@
     },
     {
       "pos": 17,
-      "name": "Wantché",
+      "name": "Gazo",
       "genres": "Artiste",
       "streams": 0
     },
     {
       "pos": 18,
-      "name": "Gazo",
+      "name": "Wantché",
       "genres": "Artiste",
       "streams": 0
     },
@@ -844,25 +844,25 @@
     },
     {
       "pos": 24,
-      "name": "Kodes",
-      "genres": "Artiste",
-      "streams": 0
-    },
-    {
-      "pos": 25,
       "name": "Leto",
       "genres": "Artiste",
       "streams": 0
     },
     {
+      "pos": 25,
+      "name": "Kodes",
+      "genres": "Artiste",
+      "streams": 0
+    },
+    {
       "pos": 26,
-      "name": "CØCA",
+      "name": "DJ Arafat",
       "genres": "Artiste",
       "streams": 0
     },
     {
       "pos": 27,
-      "name": "DJ Arafat",
+      "name": "CØCA",
       "genres": "Artiste",
       "streams": 0
     },
@@ -886,13 +886,13 @@
     },
     {
       "pos": 31,
-      "name": "Werenoi",
+      "name": "GENERATION NERF",
       "genres": "Artiste",
       "streams": 0
     },
     {
       "pos": 32,
-      "name": "GENERATION NERF",
+      "name": "Werenoi",
       "genres": "Artiste",
       "streams": 0
     },
@@ -946,13 +946,13 @@
     },
     {
       "pos": 41,
-      "name": "Babi Tape",
+      "name": "Meiway",
       "genres": "Artiste",
       "streams": 0
     },
     {
       "pos": 42,
-      "name": "Meiway",
+      "name": "Babi Tape",
       "genres": "Artiste",
       "streams": 0
     },
@@ -964,13 +964,13 @@
     },
     {
       "pos": 44,
-      "name": "3xdavs",
+      "name": "Kiff No Beat",
       "genres": "Artiste",
       "streams": 0
     },
     {
       "pos": 45,
-      "name": "Kiff No Beat",
+      "name": "3xdavs",
       "genres": "Artiste",
       "streams": 0
     },
@@ -988,13 +988,13 @@
     },
     {
       "pos": 48,
-      "name": "MD?",
+      "name": "VDA",
       "genres": "Artiste",
       "streams": 0
     },
     {
       "pos": 49,
-      "name": "VDA",
+      "name": "MD?",
       "genres": "Artiste",
       "streams": 0
     },
