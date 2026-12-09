@@ -754,19 +754,19 @@
     },
     {
       "pos": 9,
-      "name": "Philipayne",
+      "name": "LA B7",
       "genres": "Artiste",
       "streams": 0
     },
     {
       "pos": 10,
-      "name": "Fally Ipupa",
+      "name": "Philipayne",
       "genres": "Artiste",
       "streams": 0
     },
     {
       "pos": 11,
-      "name": "LA B7",
+      "name": "Fally Ipupa",
       "genres": "Artiste",
       "streams": 0
     },
@@ -808,25 +808,25 @@
     },
     {
       "pos": 18,
-      "name": "Sindika",
-      "genres": "Artiste",
-      "streams": 0
-    },
-    {
-      "pos": 19,
       "name": "Suspect 95",
       "genres": "Artiste",
       "streams": 0
     },
     {
+      "pos": 19,
+      "name": "Sindika",
+      "genres": "Artiste",
+      "streams": 0
+    },
+    {
       "pos": 20,
-      "name": "Paulo Chakal",
+      "name": "Kodes",
       "genres": "Artiste",
       "streams": 0
     },
     {
       "pos": 21,
-      "name": "Kodes",
+      "name": "Paulo Chakal",
       "genres": "Artiste",
       "streams": 0
     },
@@ -886,13 +886,13 @@
     },
     {
       "pos": 31,
-      "name": "Aya Nakamura",
+      "name": "Mauvais djo",
       "genres": "Artiste",
       "streams": 0
     },
     {
       "pos": 32,
-      "name": "Mauvais djo",
+      "name": "Aya Nakamura",
       "genres": "Artiste",
       "streams": 0
     },
@@ -916,13 +916,13 @@
     },
     {
       "pos": 36,
-      "name": "Tazeboy",
+      "name": "Tripa Gninnin",
       "genres": "Artiste",
       "streams": 0
     },
     {
       "pos": 37,
-      "name": "Tripa Gninnin",
+      "name": "Tazeboy",
       "genres": "Artiste",
       "streams": 0
     },
@@ -970,19 +970,19 @@
     },
     {
       "pos": 45,
-      "name": "Babi Tape",
+      "name": "VDA",
       "genres": "Artiste",
       "streams": 0
     },
     {
       "pos": 46,
-      "name": "3xdavs",
+      "name": "Kadirov Mania",
       "genres": "Artiste",
       "streams": 0
     },
     {
       "pos": 47,
-      "name": "VDA",
+      "name": "Babi Tape",
       "genres": "Artiste",
       "streams": 0
     },
@@ -994,13 +994,13 @@
     },
     {
       "pos": 49,
-      "name": "Kadirov Mania",
+      "name": "3xdavs",
       "genres": "Artiste",
       "streams": 0
     },
     {
       "pos": 50,
-      "name": "Doupi Papillon",
+      "name": "KAGE",
       "genres": "Artiste",
       "streams": 0
     }
