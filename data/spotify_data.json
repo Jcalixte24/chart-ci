@@ -480,8 +480,8 @@
     },
     {
       "pos": 20,
-      "title": "Vibration Universelle",
-      "artist": "Josey",
+      "title": "C'EST PAS UN JEU",
+      "artist": "Himra, Mauvais djo",
       "type": "Album",
       "mov": "="
     },
@@ -501,8 +501,8 @@
     },
     {
       "pos": 23,
-      "title": "C'EST PAS UN JEU",
-      "artist": "Himra, Mauvais djo",
+      "title": "Vibration Universelle",
+      "artist": "Josey",
       "type": "Album",
       "mov": "="
     },
@@ -515,15 +515,15 @@
     },
     {
       "pos": 25,
-      "title": "Formule 7",
-      "artist": "Fally Ipupa",
+      "title": "Rue André Bréchet",
+      "artist": "Leto",
       "type": "Album",
       "mov": "="
     },
     {
       "pos": 26,
-      "title": "Rue André Bréchet",
-      "artist": "Leto",
+      "title": "Formule 7",
+      "artist": "Fally Ipupa",
       "type": "Album",
       "mov": "="
     },
@@ -557,15 +557,15 @@
     },
     {
       "pos": 31,
-      "title": "RÉSONANCE",
-      "artist": "Josey",
+      "title": "M$NEY",
+      "artist": "Asake",
       "type": "Album",
       "mov": "="
     },
     {
       "pos": 32,
-      "title": "M$NEY",
-      "artist": "Asake",
+      "title": "RÉSONANCE",
+      "artist": "Josey",
       "type": "Album",
       "mov": "="
     },
@@ -585,15 +585,15 @@
     },
     {
       "pos": 35,
-      "title": "Démosthène Zeus",
-      "artist": "Suspect 95",
+      "title": "Gentleman 2.0",
+      "artist": "Dadju",
       "type": "Album",
       "mov": "="
     },
     {
       "pos": 36,
-      "title": "Gentleman 2.0",
-      "artist": "Dadju",
+      "title": "Démosthène Zeus",
+      "artist": "Suspect 95",
       "type": "Album",
       "mov": "="
     },
@@ -676,22 +676,22 @@
     },
     {
       "pos": 48,
+      "title": "DIEUDONNÉ",
+      "artist": "LA B7",
+      "type": "Album",
+      "mov": "="
+    },
+    {
+      "pos": 49,
       "title": "PRINCE MOULA$",
       "artist": "Lamoula$",
       "type": "Album",
       "mov": "="
     },
     {
-      "pos": 49,
+      "pos": 50,
       "title": "Comme prévu",
       "artist": "Ninho",
-      "type": "Album",
-      "mov": "="
-    },
-    {
-      "pos": 50,
-      "title": "DIEUDONNÉ",
-      "artist": "LA B7",
       "type": "Album",
       "mov": "="
     }
