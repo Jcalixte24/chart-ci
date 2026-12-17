@@ -396,15 +396,15 @@
     },
     {
       "pos": 7,
-      "title": "2026 Golden Run",
-      "artist": "TRK.",
+      "title": "Destin",
+      "artist": "Ninho",
       "type": "Album",
       "mov": "="
     },
     {
       "pos": 8,
-      "title": "Destin",
-      "artist": "Ninho",
+      "title": "2026 Golden Run",
+      "artist": "TRK.",
       "type": "Album",
       "mov": "="
     },
@@ -529,36 +529,36 @@
     },
     {
       "pos": 26,
+      "title": "C'est Toi Qui Vois",
+      "artist": "Josey",
+      "type": "Album",
+      "mov": "="
+    },
+    {
+      "pos": 27,
       "title": "Flâ Ni",
       "artist": "Ameka Zrai",
       "type": "Album",
       "mov": "="
     },
     {
-      "pos": 27,
+      "pos": 28,
       "title": "PLATINUM TRAPPER",
       "artist": "Wantché",
       "type": "Album",
       "mov": "="
     },
     {
-      "pos": 28,
+      "pos": 29,
       "title": "M.I.L.S 3",
       "artist": "Ninho",
       "type": "Album",
       "mov": "="
     },
     {
-      "pos": 29,
+      "pos": 30,
       "title": "Poison Ou Antidote",
       "artist": "Dadju",
-      "type": "Album",
-      "mov": "="
-    },
-    {
-      "pos": 30,
-      "title": "C'est Toi Qui Vois",
-      "artist": "Josey",
       "type": "Album",
       "mov": "="
     },
@@ -578,15 +578,15 @@
     },
     {
       "pos": 33,
-      "title": "LIONNIMO",
-      "artist": "gbon lion, PERENIMO",
+      "title": "N'soukôh",
+      "artist": "Josey",
       "type": "Album",
       "mov": "="
     },
     {
       "pos": 34,
-      "title": "Vibration Universelle",
-      "artist": "Josey",
+      "title": "Gentleman 2.0",
+      "artist": "Dadju",
       "type": "Album",
       "mov": "="
     },
@@ -599,15 +599,15 @@
     },
     {
       "pos": 36,
-      "title": "Gentleman 2.0",
-      "artist": "Dadju",
+      "title": "Vibration Universelle",
+      "artist": "Josey",
       "type": "Album",
       "mov": "="
     },
     {
       "pos": 37,
-      "title": "N'soukôh",
-      "artist": "Josey",
+      "title": "LIONNIMO",
+      "artist": "gbon lion, PERENIMO",
       "type": "Album",
       "mov": "="
     },
@@ -627,15 +627,15 @@
     },
     {
       "pos": 40,
-      "title": "Démosthène Zeus",
-      "artist": "Suspect 95",
+      "title": "MÉTAMORPHOSE",
+      "artist": "SK 07",
       "type": "Album",
       "mov": "="
     },
     {
       "pos": 41,
-      "title": "MÉTAMORPHOSE",
-      "artist": "SK 07",
+      "title": "Démosthène Zeus",
+      "artist": "Suspect 95",
       "type": "Album",
       "mov": "="
     },
@@ -655,29 +655,29 @@
     },
     {
       "pos": 44,
-      "title": "FREELYM",
-      "artist": "døpelym",
-      "type": "Album",
-      "mov": "="
-    },
-    {
-      "pos": 45,
       "title": "JEUNE RICHE & CELEBRE (DELUXE)",
       "artist": "THB",
       "type": "Album",
       "mov": "="
     },
     {
+      "pos": 45,
+      "title": "FREELYM",
+      "artist": "døpelym",
+      "type": "Album",
+      "mov": "="
+    },
+    {
       "pos": 46,
-      "title": "LVDG PACK 2",
-      "artist": "TRK.",
+      "title": "Le 45",
+      "artist": "FLOCKY45",
       "type": "Album",
       "mov": "="
     },
     {
       "pos": 47,
-      "title": "Le 45",
-      "artist": "FLOCKY45",
+      "title": "LVDG PACK 2",
+      "artist": "TRK.",
       "type": "Album",
       "mov": "="
     },
@@ -862,19 +862,19 @@
     },
     {
       "pos": 27,
-      "name": "GENERATION NERF",
-      "genres": "Artiste",
-      "streams": 0
-    },
-    {
-      "pos": 28,
       "name": "DJ Arafat",
       "genres": "Artiste",
       "streams": 0
     },
     {
-      "pos": 29,
+      "pos": 28,
       "name": "Mauvais djo",
+      "genres": "Artiste",
+      "streams": 0
+    },
+    {
+      "pos": 29,
+      "name": "GENERATION NERF",
       "genres": "Artiste",
       "streams": 0
     },
@@ -934,13 +934,13 @@
     },
     {
       "pos": 39,
-      "name": "Tazeboy",
+      "name": "L'Oiseau Rare",
       "genres": "Artiste",
       "streams": 0
     },
     {
       "pos": 40,
-      "name": "L'Oiseau Rare",
+      "name": "Tazeboy",
       "genres": "Artiste",
       "streams": 0
     },
@@ -964,13 +964,13 @@
     },
     {
       "pos": 44,
-      "name": "Espoir 2000",
+      "name": "Kaaris",
       "genres": "Artiste",
       "streams": 0
     },
     {
       "pos": 45,
-      "name": "Kaaris",
+      "name": "Espoir 2000",
       "genres": "Artiste",
       "streams": 0
     },
@@ -988,19 +988,19 @@
     },
     {
       "pos": 48,
-      "name": "Jr La Melo",
-      "genres": "Artiste",
-      "streams": 0
-    },
-    {
-      "pos": 49,
       "name": "Azazou Satelite",
       "genres": "Artiste",
       "streams": 0
     },
     {
-      "pos": 50,
+      "pos": 49,
       "name": "Babi Tape",
+      "genres": "Artiste",
+      "streams": 0
+    },
+    {
+      "pos": 50,
+      "name": "Jr La Melo",
       "genres": "Artiste",
       "streams": 0
     }
