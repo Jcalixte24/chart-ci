@@ -9,36 +9,36 @@
     },
     {
       "pos": 2,
-      "title": "DONI DONI",
-      "artist": "6kohSly, Widgunz",
-      "mov": "=",
-      "streams": 0
-    },
-    {
-      "pos": 3,
-      "title": "SKELELU",
-      "artist": "Ameka Zrai, Didi B, TRK., Sindika, Team Paiya",
-      "mov": "=",
-      "streams": 0
-    },
-    {
-      "pos": 4,
       "title": "Sympa",
       "artist": "Kadirov Mania, Madouro tchoutchou",
       "mov": "=",
       "streams": 0
     },
     {
+      "pos": 3,
+      "title": "ABOBOLAIS MIGNON",
+      "artist": "BadX55",
+      "mov": "=",
+      "streams": 0
+    },
+    {
+      "pos": 4,
+      "title": "SKELELU",
+      "artist": "Ameka Zrai, Didi B, TRK., Sindika, Team Paiya",
+      "mov": "=",
+      "streams": 0
+    },
+    {
       "pos": 5,
-      "title": "C'est Gâté",
-      "artist": "Philipayne, DJ MARCO, Tchaikabo, 1X KAMIKAZ",
+      "title": "DONI DONI",
+      "artist": "6kohSly, Widgunz",
       "mov": "=",
       "streams": 0
     },
     {
       "pos": 6,
-      "title": "ABOBOLAIS MIGNON",
-      "artist": "BadX55",
+      "title": "C'est Gâté",
+      "artist": "Philipayne, DJ MARCO, Tchaikabo, 1X KAMIKAZ",
       "mov": "=",
       "streams": 0
     },
@@ -51,8 +51,8 @@
     },
     {
       "pos": 8,
-      "title": "Hello",
-      "artist": "No Limit, Tiakola, Burna Boy, Skread",
+      "title": "Cœur De Pirate",
+      "artist": "Tiakola",
       "mov": "=",
       "streams": 0
     },
@@ -65,15 +65,15 @@
     },
     {
       "pos": 10,
-      "title": "La Nocturne",
-      "artist": "Tiakola, Theodora",
+      "title": "Hello",
+      "artist": "No Limit, Tiakola, Burna Boy, Skread",
       "mov": "=",
       "streams": 0
     },
     {
       "pos": 11,
-      "title": "Niska",
-      "artist": "-",
+      "title": "Rightnow",
+      "artist": "KAGE",
       "mov": "=",
       "streams": 0
     },
@@ -86,267 +86,267 @@
     },
     {
       "pos": 13,
-      "title": "Rightnow",
-      "artist": "KAGE",
+      "title": "DJOROBITE",
+      "artist": "Himra",
       "mov": "=",
       "streams": 0
     },
     {
       "pos": 14,
-      "title": "Today",
-      "artist": "Guy2Bezbar, Mauvais djo",
-      "mov": "=",
-      "streams": 0
-    },
-    {
-      "pos": 15,
-      "title": "THB",
-      "artist": "-",
-      "mov": "=",
-      "streams": 0
-    },
-    {
-      "pos": 16,
       "title": "Dedans",
       "artist": "L2B",
       "mov": "=",
       "streams": 0
     },
     {
-      "pos": 17,
-      "title": "44 (feat. Yaro)",
-      "artist": "Ninho, Yaro",
-      "mov": "=",
-      "streams": 0
-    },
-    {
-      "pos": 18,
-      "title": "Chambre d'hôtel",
-      "artist": "Rsko, Mauvais djo",
-      "mov": "=",
-      "streams": 0
-    },
-    {
-      "pos": 19,
-      "title": "NOSTALGIE",
-      "artist": "Himra",
-      "mov": "=",
-      "streams": 0
-    },
-    {
-      "pos": 20,
-      "title": "CONTROLLA",
-      "artist": "TRK.",
-      "mov": "=",
-      "streams": 0
-    },
-    {
-      "pos": 21,
-      "title": "Deux têtes",
-      "artist": "NI cko",
-      "mov": "=",
-      "streams": 0
-    },
-    {
-      "pos": 22,
-      "title": "Ayo",
-      "artist": "Emma'a, L'Oiseau Rare",
-      "mov": "=",
-      "streams": 0
-    },
-    {
-      "pos": 23,
+      "pos": 15,
       "title": "WAWA",
       "artist": "Kodes, Himra",
       "mov": "=",
       "streams": 0
     },
     {
+      "pos": 16,
+      "title": "Vedette",
+      "artist": "Azazou Satelite",
+      "mov": "=",
+      "streams": 0
+    },
+    {
+      "pos": 17,
+      "title": "CONTROLLA",
+      "artist": "TRK.",
+      "mov": "=",
+      "streams": 0
+    },
+    {
+      "pos": 18,
+      "title": "SOUKINI",
+      "artist": "MARCO DENON, H.A",
+      "mov": "=",
+      "streams": 0
+    },
+    {
+      "pos": 19,
+      "title": "Accélération",
+      "artist": "CØCA, La b 7",
+      "mov": "=",
+      "streams": 0
+    },
+    {
+      "pos": 20,
+      "title": "BON MOOD",
+      "artist": "døpelym",
+      "mov": "=",
+      "streams": 0
+    },
+    {
+      "pos": 21,
+      "title": "Today",
+      "artist": "Guy2Bezbar, Mauvais djo",
+      "mov": "=",
+      "streams": 0
+    },
+    {
+      "pos": 22,
+      "title": "BIRDMAN & WEEZY",
+      "artist": "AsapJo, Himra",
+      "mov": "=",
+      "streams": 0
+    },
+    {
+      "pos": 23,
+      "title": "Deux têtes",
+      "artist": "NI cko",
+      "mov": "=",
+      "streams": 0
+    },
+    {
       "pos": 24,
-      "title": "HENNESSY",
-      "artist": "Arii, PstBad Jess, LA M1M1",
+      "title": "Chambre d'hôtel",
+      "artist": "Rsko, Mauvais djo",
       "mov": "=",
       "streams": 0
     },
     {
       "pos": 25,
-      "title": "C'est Toi Qui Vois",
-      "artist": "Josey",
-      "mov": "=",
-      "streams": 0
-    },
-    {
-      "pos": 26,
-      "title": "BADMAN GANGSTA",
-      "artist": "Asake, Tiakola",
-      "mov": "=",
-      "streams": 0
-    },
-    {
-      "pos": 27,
-      "title": "Je n’aime que toi",
-      "artist": "Fally Ipupa",
-      "mov": "=",
-      "streams": 0
-    },
-    {
-      "pos": 28,
-      "title": "Criminel",
-      "artist": "Bramsito, Niska",
-      "mov": "=",
-      "streams": 0
-    },
-    {
-      "pos": 29,
-      "title": "MIROBOLANT",
-      "artist": "63KLUF",
-      "mov": "=",
-      "streams": 0
-    },
-    {
-      "pos": 30,
-      "title": "Himalaya",
-      "artist": "Vacra, GIMS",
-      "mov": "=",
-      "streams": 0
-    },
-    {
-      "pos": 31,
-      "title": "JAMAIS CHERLA",
-      "artist": "GENERATION NERF, døpelym, Himra",
-      "mov": "=",
-      "streams": 0
-    },
-    {
-      "pos": 32,
       "title": "BAHI (feat. OG Mahilet)",
       "artist": "Wantché, OG Mahilet",
       "mov": "=",
       "streams": 0
     },
     {
+      "pos": 26,
+      "title": "Tout Gâter",
+      "artist": "Agato, Kadirov Mania",
+      "mov": "=",
+      "streams": 0
+    },
+    {
+      "pos": 27,
+      "title": "SIPI SIPI",
+      "artist": "Kasper Danger",
+      "mov": "=",
+      "streams": 0
+    },
+    {
+      "pos": 28,
+      "title": "HENNESSY",
+      "artist": "Arii, PstBad Jess, LA M1M1",
+      "mov": "=",
+      "streams": 0
+    },
+    {
+      "pos": 29,
+      "title": "Niska",
+      "artist": "-",
+      "mov": "=",
+      "streams": 0
+    },
+    {
+      "pos": 30,
+      "title": "DON'T PLAY",
+      "artist": "jam$co",
+      "mov": "=",
+      "streams": 0
+    },
+    {
+      "pos": 31,
+      "title": "BALADER",
+      "artist": "THB",
+      "mov": "=",
+      "streams": 0
+    },
+    {
+      "pos": 32,
+      "title": "Ayo",
+      "artist": "Emma'a, L'Oiseau Rare",
+      "mov": "=",
+      "streams": 0
+    },
+    {
       "pos": 33,
-      "title": "OVG ( on va gagner)",
-      "artist": "Ariel Sheney",
+      "title": "BADMAN GANGSTA",
+      "artist": "Asake, Tiakola",
       "mov": "=",
       "streams": 0
     },
     {
       "pos": 34,
-      "title": "SAMALAKOLO vie ta vie",
-      "artist": "Samy Succès",
+      "title": "MAMI WATA",
+      "artist": "Gazo, Tiakola",
       "mov": "=",
       "streams": 0
     },
     {
       "pos": 35,
+      "title": "JAMAIS CHERLA",
+      "artist": "GENERATION NERF, døpelym, Himra",
+      "mov": "=",
+      "streams": 0
+    },
+    {
+      "pos": 36,
+      "title": "CASSE TES REINS",
+      "artist": "Dydy Yeman",
+      "mov": "=",
+      "streams": 0
+    },
+    {
+      "pos": 37,
+      "title": "Mauvais djo",
+      "artist": "-",
+      "mov": "=",
+      "streams": 0
+    },
+    {
+      "pos": 38,
+      "title": "LES DIAMANTS DE BOKASSA",
+      "artist": "Ninho, Tiakola",
+      "mov": "=",
+      "streams": 0
+    },
+    {
+      "pos": 39,
       "title": "Meridian",
       "artist": "Dave, Tiakola",
       "mov": "=",
       "streams": 0
     },
     {
-      "pos": 36,
-      "title": "Barbie",
-      "artist": "Jeune Morty",
-      "mov": "=",
-      "streams": 0
-    },
-    {
-      "pos": 37,
-      "title": "Tchiki",
-      "artist": "Aya Nakamura",
-      "mov": "=",
-      "streams": 0
-    },
-    {
-      "pos": 38,
-      "title": "Mon Dos",
-      "artist": "Morijah, Colombe Merveille",
-      "mov": "=",
-      "streams": 0
-    },
-    {
-      "pos": 39,
-      "title": "DJANDJOUAVIE",
-      "artist": "CØCA",
-      "mov": "=",
-      "streams": 0
-    },
-    {
       "pos": 40,
-      "title": "DANS LE DOS",
-      "artist": "NO PAIN NO GAIN, Himra, Ninho",
+      "title": "Mouvement",
+      "artist": "Kadja, Faroch",
       "mov": "=",
       "streams": 0
     },
     {
       "pos": 41,
+      "title": "Criminel",
+      "artist": "Bramsito, Niska",
+      "mov": "=",
+      "streams": 0
+    },
+    {
+      "pos": 42,
+      "title": "Δ. Dieu ne ment jamais",
+      "artist": "Damso",
+      "mov": "=",
+      "streams": 0
+    },
+    {
+      "pos": 43,
+      "title": "Batman",
+      "artist": "Bedry",
+      "mov": "=",
+      "streams": 0
+    },
+    {
+      "pos": 44,
+      "title": "Bébé Lion",
+      "artist": "Kaaris, LA B7",
+      "mov": "=",
+      "streams": 0
+    },
+    {
+      "pos": 45,
+      "title": "OUH OUH YEAH",
+      "artist": "Goh Dedi, Lynothecosmoskid",
+      "mov": "=",
+      "streams": 0
+    },
+    {
+      "pos": 46,
       "title": "UNETHICAL",
       "artist": "Faouzia",
       "mov": "=",
       "streams": 0
     },
     {
-      "pos": 42,
-      "title": "P A S C O M M E Ç A",
-      "artist": "Tayc, Tiakola",
-      "mov": "=",
-      "streams": 0
-    },
-    {
-      "pos": 43,
-      "title": "Nouchi Love",
-      "artist": "Babi Tape, Paulo Chakal, Didi B",
-      "mov": "=",
-      "streams": 0
-    },
-    {
-      "pos": 44,
-      "title": "Ayé",
-      "artist": "MEECH, LUCKY",
-      "mov": "=",
-      "streams": 0
-    },
-    {
-      "pos": 45,
-      "title": "Giga de Cali",
-      "artist": "Didi B, Widgunz",
-      "mov": "=",
-      "streams": 0
-    },
-    {
-      "pos": 46,
-      "title": "OH MAMA",
-      "artist": "Genezio, R2",
-      "mov": "=",
-      "streams": 0
-    },
-    {
       "pos": 47,
-      "title": "LISTEN TO MY VOICE (feat. Omah Lay & Victony)",
-      "artist": "Tempoe, OMAH LAY, Victony",
+      "title": "MATATA",
+      "artist": "Tazeboy",
       "mov": "=",
       "streams": 0
     },
     {
       "pos": 48,
-      "title": "Comme Toi",
-      "artist": "Josman",
+      "title": "Tout va bien",
+      "artist": "Djeffi, Tiakola",
       "mov": "=",
       "streams": 0
     },
     {
       "pos": 49,
-      "title": "Biama Brut Reverse",
-      "artist": "Oyoki Onanayo, Renard Barakissa, Kadirov Mania",
+      "title": "INTRONISATION",
+      "artist": "YØUSS",
       "mov": "=",
       "streams": 0
     },
     {
       "pos": 50,
-      "title": "FLEURS (feat. Tiakola)",
-      "artist": "Gazo, Tiakola",
+      "title": "Himalaya",
+      "artist": "Vacra, GIMS",
       "mov": "=",
       "streams": 0
     }
@@ -452,15 +452,15 @@
     },
     {
       "pos": 15,
-      "title": "Jefe",
-      "artist": "Ninho",
+      "title": "Mélo",
+      "artist": "Tiakola",
       "type": "Album",
       "mov": "="
     },
     {
       "pos": 16,
-      "title": "Mélo",
-      "artist": "Tiakola",
+      "title": "Jefe",
+      "artist": "Ninho",
       "type": "Album",
       "mov": "="
     },
@@ -473,15 +473,15 @@
     },
     {
       "pos": 18,
-      "title": "DIYILEM & BAZARHOFF : GENIUS",
-      "artist": "Didi B",
+      "title": "JEUNE & RICHE",
+      "artist": "Himra",
       "type": "Album",
       "mov": "="
     },
     {
       "pos": 19,
-      "title": "JEUNE & RICHE",
-      "artist": "Himra",
+      "title": "DIYILEM & BAZARHOFF : GENIUS",
+      "artist": "Didi B",
       "type": "Album",
       "mov": "="
     },
@@ -508,29 +508,29 @@
     },
     {
       "pos": 23,
+      "title": "C'est Toi Qui Vois",
+      "artist": "Josey",
+      "type": "Album",
+      "mov": "="
+    },
+    {
+      "pos": 24,
       "title": "Rue André Bréchet",
       "artist": "Leto",
       "type": "Album",
       "mov": "="
     },
     {
-      "pos": 24,
+      "pos": 25,
       "title": "74Block",
       "artist": "LA B7",
       "type": "Album",
       "mov": "="
     },
     {
-      "pos": 25,
+      "pos": 26,
       "title": "Formule 7",
       "artist": "Fally Ipupa",
-      "type": "Album",
-      "mov": "="
-    },
-    {
-      "pos": 26,
-      "title": "C'est Toi Qui Vois",
-      "artist": "Josey",
       "type": "Album",
       "mov": "="
     },
@@ -571,15 +571,15 @@
     },
     {
       "pos": 32,
-      "title": "1X",
-      "artist": "Himra",
+      "title": "N'soukôh",
+      "artist": "Josey",
       "type": "Album",
       "mov": "="
     },
     {
       "pos": 33,
-      "title": "N'soukôh",
-      "artist": "Josey",
+      "title": "1X",
+      "artist": "Himra",
       "type": "Album",
       "mov": "="
     },
@@ -599,15 +599,15 @@
     },
     {
       "pos": 36,
-      "title": "Vibration Universelle",
-      "artist": "Josey",
+      "title": "LIONNIMO",
+      "artist": "gbon lion, PERENIMO",
       "type": "Album",
       "mov": "="
     },
     {
       "pos": 37,
-      "title": "LIONNIMO",
-      "artist": "gbon lion, PERENIMO",
+      "title": "Vibration Universelle",
+      "artist": "Josey",
       "type": "Album",
       "mov": "="
     },
@@ -648,15 +648,15 @@
     },
     {
       "pos": 43,
-      "title": "RÉSONANCE",
-      "artist": "Josey",
+      "title": "JEUNE RICHE & CELEBRE (DELUXE)",
+      "artist": "THB",
       "type": "Album",
       "mov": "="
     },
     {
       "pos": 44,
-      "title": "JEUNE RICHE & CELEBRE (DELUXE)",
-      "artist": "THB",
+      "title": "Le 45",
+      "artist": "FLOCKY45",
       "type": "Album",
       "mov": "="
     },
@@ -669,36 +669,36 @@
     },
     {
       "pos": 46,
-      "title": "Le 45",
-      "artist": "FLOCKY45",
+      "title": "RÉSONANCE",
+      "artist": "Josey",
       "type": "Album",
       "mov": "="
     },
     {
       "pos": 47,
-      "title": "LVDG PACK 2",
-      "artist": "TRK.",
-      "type": "Album",
-      "mov": "="
-    },
-    {
-      "pos": 48,
       "title": "FAST LIFE",
       "artist": "L2B",
       "type": "Album",
       "mov": "="
     },
     {
+      "pos": 48,
+      "title": "LVDG PACK 2",
+      "artist": "TRK.",
+      "type": "Album",
+      "mov": "="
+    },
+    {
       "pos": 49,
-      "title": "FREESTYLE SGL #2",
-      "artist": "LA B7",
+      "title": "BDLM VOL.1",
+      "artist": "Tiakola",
       "type": "Album",
       "mov": "="
     },
     {
       "pos": 50,
-      "title": "DIEUDONNÉ",
-      "artist": "LA B7",
+      "title": "Suprématie",
+      "artist": "Kadirov Mania",
       "type": "Album",
       "mov": "="
     }
@@ -784,13 +784,13 @@
     },
     {
       "pos": 14,
-      "name": "GIMS",
+      "name": "Kodes",
       "genres": "Artiste",
       "streams": 0
     },
     {
       "pos": 15,
-      "name": "Kodes",
+      "name": "GIMS",
       "genres": "Artiste",
       "streams": 0
     },
@@ -862,13 +862,13 @@
     },
     {
       "pos": 27,
-      "name": "DJ Arafat",
+      "name": "Mauvais djo",
       "genres": "Artiste",
       "streams": 0
     },
     {
       "pos": 28,
-      "name": "Mauvais djo",
+      "name": "DJ Arafat",
       "genres": "Artiste",
       "streams": 0
     },
@@ -910,13 +910,13 @@
     },
     {
       "pos": 35,
-      "name": "Werenoi",
+      "name": "Kadirov Mania",
       "genres": "Artiste",
       "streams": 0
     },
     {
       "pos": 36,
-      "name": "Kadirov Mania",
+      "name": "Werenoi",
       "genres": "Artiste",
       "streams": 0
     },
@@ -940,19 +940,19 @@
     },
     {
       "pos": 40,
-      "name": "Tazeboy",
-      "genres": "Artiste",
-      "streams": 0
-    },
-    {
-      "pos": 41,
       "name": "Dydy Yeman",
       "genres": "Artiste",
       "streams": 0
     },
     {
-      "pos": 42,
+      "pos": 41,
       "name": "Lamoula$",
+      "genres": "Artiste",
+      "streams": 0
+    },
+    {
+      "pos": 42,
+      "name": "Tazeboy",
       "genres": "Artiste",
       "streams": 0
     },
@@ -982,13 +982,13 @@
     },
     {
       "pos": 47,
-      "name": "3xdavs",
+      "name": "Azazou Satelite",
       "genres": "Artiste",
       "streams": 0
     },
     {
       "pos": 48,
-      "name": "Azazou Satelite",
+      "name": "3xdavs",
       "genres": "Artiste",
       "streams": 0
     },
@@ -1000,7 +1000,7 @@
     },
     {
       "pos": 50,
-      "name": "Jr La Melo",
+      "name": "Meiway",
       "genres": "Artiste",
       "streams": 0
     }
