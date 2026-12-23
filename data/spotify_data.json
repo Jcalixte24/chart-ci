@@ -529,15 +529,15 @@
     },
     {
       "pos": 26,
-      "title": "Formule 7",
-      "artist": "Fally Ipupa",
+      "title": "N'soukôh",
+      "artist": "Josey",
       "type": "Album",
       "mov": "="
     },
     {
       "pos": 27,
-      "title": "N'soukôh",
-      "artist": "Josey",
+      "title": "Formule 7",
+      "artist": "Fally Ipupa",
       "type": "Album",
       "mov": "="
     },
@@ -571,15 +571,15 @@
     },
     {
       "pos": 32,
-      "title": "M$NEY",
-      "artist": "Asake",
+      "title": "1X",
+      "artist": "Himra",
       "type": "Album",
       "mov": "="
     },
     {
       "pos": 33,
-      "title": "1X",
-      "artist": "Himra",
+      "title": "M$NEY",
+      "artist": "Asake",
       "type": "Album",
       "mov": "="
     },
@@ -592,15 +592,15 @@
     },
     {
       "pos": 35,
-      "title": "M.I.L.S 4",
-      "artist": "Ninho",
+      "title": "Suprématie",
+      "artist": "Kadirov Mania",
       "type": "Album",
       "mov": "="
     },
     {
       "pos": 36,
-      "title": "Suprématie",
-      "artist": "Kadirov Mania",
+      "title": "M.I.L.S 4",
+      "artist": "Ninho",
       "type": "Album",
       "mov": "="
     },
@@ -613,15 +613,15 @@
     },
     {
       "pos": 38,
-      "title": "MÉTAMORPHOSE",
-      "artist": "SK 07",
+      "title": "JEUNE RICHE & CELEBRE (DELUXE)",
+      "artist": "THB",
       "type": "Album",
       "mov": "="
     },
     {
       "pos": 39,
-      "title": "JEUNE RICHE & CELEBRE (DELUXE)",
-      "artist": "THB",
+      "title": "MÉTAMORPHOSE",
+      "artist": "SK 07",
       "type": "Album",
       "mov": "="
     },
@@ -662,29 +662,29 @@
     },
     {
       "pos": 45,
-      "title": "Youyou Oplus",
-      "artist": "Ks Bloom",
-      "type": "Album",
-      "mov": "="
-    },
-    {
-      "pos": 46,
-      "title": "Vibration Universelle",
-      "artist": "Josey",
-      "type": "Album",
-      "mov": "="
-    },
-    {
-      "pos": 47,
       "title": "LVDG PACK 2",
       "artist": "TRK.",
       "type": "Album",
       "mov": "="
     },
     {
-      "pos": 48,
+      "pos": 46,
+      "title": "Youyou Oplus",
+      "artist": "Ks Bloom",
+      "type": "Album",
+      "mov": "="
+    },
+    {
+      "pos": 47,
       "title": "BDLM VOL.1",
       "artist": "Tiakola",
+      "type": "Album",
+      "mov": "="
+    },
+    {
+      "pos": 48,
+      "title": "Vibration Universelle",
+      "artist": "Josey",
       "type": "Album",
       "mov": "="
     },
@@ -697,8 +697,8 @@
     },
     {
       "pos": 50,
-      "title": "RÉSONANCE",
-      "artist": "Josey",
+      "title": "DIVAS",
+      "artist": "Roseline Layo",
       "type": "Album",
       "mov": "="
     }
@@ -814,13 +814,13 @@
     },
     {
       "pos": 19,
-      "name": "Sindika",
+      "name": "CØCA",
       "genres": "Artiste",
       "streams": 0
     },
     {
       "pos": 20,
-      "name": "CØCA",
+      "name": "Sindika",
       "genres": "Artiste",
       "streams": 0
     },
@@ -844,19 +844,19 @@
     },
     {
       "pos": 24,
-      "name": "Paulo Chakal",
-      "genres": "Artiste",
-      "streams": 0
-    },
-    {
-      "pos": 25,
       "name": "JP N'DA",
       "genres": "Artiste",
       "streams": 0
     },
     {
-      "pos": 26,
+      "pos": 25,
       "name": "Kadirov Mania",
+      "genres": "Artiste",
+      "streams": 0
+    },
+    {
+      "pos": 26,
+      "name": "Paulo Chakal",
       "genres": "Artiste",
       "streams": 0
     },
@@ -916,37 +916,37 @@
     },
     {
       "pos": 36,
-      "name": "Werenoi",
-      "genres": "Artiste",
-      "streams": 0
-    },
-    {
-      "pos": 37,
       "name": "KAGE",
       "genres": "Artiste",
       "streams": 0
     },
     {
-      "pos": 38,
+      "pos": 37,
       "name": "Lamoula$",
       "genres": "Artiste",
       "streams": 0
     },
     {
+      "pos": 38,
+      "name": "Werenoi",
+      "genres": "Artiste",
+      "streams": 0
+    },
+    {
       "pos": 39,
-      "name": "Kiff No Beat",
+      "name": "Kaaris",
       "genres": "Artiste",
       "streams": 0
     },
     {
       "pos": 40,
-      "name": "Dydy Yeman",
+      "name": "Kiff No Beat",
       "genres": "Artiste",
       "streams": 0
     },
     {
       "pos": 41,
-      "name": "Kaaris",
+      "name": "Dydy Yeman",
       "genres": "Artiste",
       "streams": 0
     },
@@ -958,13 +958,13 @@
     },
     {
       "pos": 43,
-      "name": "Tripa Gninnin",
+      "name": "Tazeboy",
       "genres": "Artiste",
       "streams": 0
     },
     {
       "pos": 44,
-      "name": "Tazeboy",
+      "name": "Tripa Gninnin",
       "genres": "Artiste",
       "streams": 0
     },
@@ -988,19 +988,19 @@
     },
     {
       "pos": 48,
-      "name": "Babi Tape",
+      "name": "KeBlack",
       "genres": "Artiste",
       "streams": 0
     },
     {
       "pos": 49,
-      "name": "3xdavs",
+      "name": "Babi Tape",
       "genres": "Artiste",
       "streams": 0
     },
     {
       "pos": 50,
-      "name": "KeBlack",
+      "name": "L2B",
       "genres": "Artiste",
       "streams": 0
     }
