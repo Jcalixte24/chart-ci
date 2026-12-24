@@ -431,15 +431,15 @@
     },
     {
       "pos": 12,
-      "title": "NEWSTALGIA",
-      "artist": "KRM",
+      "title": "Mélo",
+      "artist": "Tiakola",
       "type": "Album",
       "mov": "="
     },
     {
       "pos": 13,
-      "title": "Mélo",
-      "artist": "Tiakola",
+      "title": "NEWSTALGIA",
+      "artist": "KRM",
       "type": "Album",
       "mov": "="
     },
@@ -480,8 +480,8 @@
     },
     {
       "pos": 19,
-      "title": "IN INFINITUM",
-      "artist": "SDM",
+      "title": "BIG AKA 4 AKA KAI",
+      "artist": "Himra",
       "type": "Album",
       "mov": "="
     },
@@ -494,8 +494,8 @@
     },
     {
       "pos": 21,
-      "title": "BIG AKA 4 AKA KAI",
-      "artist": "Himra",
+      "title": "IN INFINITUM",
+      "artist": "SDM",
       "type": "Album",
       "mov": "="
     },
@@ -515,22 +515,22 @@
     },
     {
       "pos": 24,
+      "title": "N'soukôh",
+      "artist": "Josey",
+      "type": "Album",
+      "mov": "="
+    },
+    {
+      "pos": 25,
       "title": "74Block",
       "artist": "LA B7",
       "type": "Album",
       "mov": "="
     },
     {
-      "pos": 25,
+      "pos": 26,
       "title": "Rue André Bréchet",
       "artist": "Leto",
-      "type": "Album",
-      "mov": "="
-    },
-    {
-      "pos": 26,
-      "title": "N'soukôh",
-      "artist": "Josey",
       "type": "Album",
       "mov": "="
     },
@@ -557,29 +557,29 @@
     },
     {
       "pos": 30,
-      "title": "M.I.L.S 3",
-      "artist": "Ninho",
-      "type": "Album",
-      "mov": "="
-    },
-    {
-      "pos": 31,
-      "title": "Poison Ou Antidote",
-      "artist": "Dadju",
-      "type": "Album",
-      "mov": "="
-    },
-    {
-      "pos": 32,
       "title": "1X",
       "artist": "Himra",
       "type": "Album",
       "mov": "="
     },
     {
-      "pos": 33,
+      "pos": 31,
+      "title": "M.I.L.S 3",
+      "artist": "Ninho",
+      "type": "Album",
+      "mov": "="
+    },
+    {
+      "pos": 32,
       "title": "M$NEY",
       "artist": "Asake",
+      "type": "Album",
+      "mov": "="
+    },
+    {
+      "pos": 33,
+      "title": "Poison Ou Antidote",
+      "artist": "Dadju",
       "type": "Album",
       "mov": "="
     },
@@ -606,15 +606,15 @@
     },
     {
       "pos": 37,
-      "title": "WpointM - 93120",
-      "artist": "Tiakola",
+      "title": "JEUNE RICHE & CELEBRE (DELUXE)",
+      "artist": "THB",
       "type": "Album",
       "mov": "="
     },
     {
       "pos": 38,
-      "title": "JEUNE RICHE & CELEBRE (DELUXE)",
-      "artist": "THB",
+      "title": "WpointM - 93120",
+      "artist": "Tiakola",
       "type": "Album",
       "mov": "="
     },
@@ -627,15 +627,15 @@
     },
     {
       "pos": 40,
-      "title": "XX",
-      "artist": "Fally Ipupa",
+      "title": "LIONNIMO",
+      "artist": "gbon lion, PERENIMO",
       "type": "Album",
       "mov": "="
     },
     {
       "pos": 41,
-      "title": "LIONNIMO",
-      "artist": "gbon lion, PERENIMO",
+      "title": "XX",
+      "artist": "Fally Ipupa",
       "type": "Album",
       "mov": "="
     },
@@ -669,29 +669,29 @@
     },
     {
       "pos": 46,
-      "title": "Youyou Oplus",
-      "artist": "Ks Bloom",
-      "type": "Album",
-      "mov": "="
-    },
-    {
-      "pos": 47,
       "title": "BDLM VOL.1",
       "artist": "Tiakola",
       "type": "Album",
       "mov": "="
     },
     {
+      "pos": 47,
+      "title": "Youyou Oplus",
+      "artist": "Ks Bloom",
+      "type": "Album",
+      "mov": "="
+    },
+    {
       "pos": 48,
-      "title": "Vibration Universelle",
-      "artist": "Josey",
+      "title": "Démosthène Zeus",
+      "artist": "Suspect 95",
       "type": "Album",
       "mov": "="
     },
     {
       "pos": 49,
-      "title": "Démosthène Zeus",
-      "artist": "Suspect 95",
+      "title": "Vibration Universelle",
+      "artist": "Josey",
       "type": "Album",
       "mov": "="
     },
@@ -742,13 +742,13 @@
     },
     {
       "pos": 7,
-      "name": "Dadju",
+      "name": "AsapJo",
       "genres": "Artiste",
       "streams": 0
     },
     {
       "pos": 8,
-      "name": "AsapJo",
+      "name": "Dadju",
       "genres": "Artiste",
       "streams": 0
     },
@@ -772,13 +772,13 @@
     },
     {
       "pos": 12,
-      "name": "Philipayne",
+      "name": "Kodes",
       "genres": "Artiste",
       "streams": 0
     },
     {
       "pos": 13,
-      "name": "Kodes",
+      "name": "Philipayne",
       "genres": "Artiste",
       "streams": 0
     },
@@ -808,25 +808,25 @@
     },
     {
       "pos": 18,
-      "name": "Tayc",
-      "genres": "Artiste",
-      "streams": 0
-    },
-    {
-      "pos": 19,
       "name": "CØCA",
       "genres": "Artiste",
       "streams": 0
     },
     {
-      "pos": 20,
+      "pos": 19,
       "name": "Sindika",
       "genres": "Artiste",
       "streams": 0
     },
     {
-      "pos": 21,
+      "pos": 20,
       "name": "Leto",
+      "genres": "Artiste",
+      "streams": 0
+    },
+    {
+      "pos": 21,
+      "name": "Tayc",
       "genres": "Artiste",
       "streams": 0
     },
@@ -838,19 +838,19 @@
     },
     {
       "pos": 23,
-      "name": "Suspect 95",
+      "name": "Kadirov Mania",
       "genres": "Artiste",
       "streams": 0
     },
     {
       "pos": 24,
-      "name": "JP N'DA",
+      "name": "Suspect 95",
       "genres": "Artiste",
       "streams": 0
     },
     {
       "pos": 25,
-      "name": "Kadirov Mania",
+      "name": "JP N'DA",
       "genres": "Artiste",
       "streams": 0
     },
@@ -880,13 +880,13 @@
     },
     {
       "pos": 30,
-      "name": "SDM",
+      "name": "Niska",
       "genres": "Artiste",
       "streams": 0
     },
     {
       "pos": 31,
-      "name": "Niska",
+      "name": "SDM",
       "genres": "Artiste",
       "streams": 0
     },
@@ -898,13 +898,13 @@
     },
     {
       "pos": 33,
-      "name": "Damso",
+      "name": "Aya Nakamura",
       "genres": "Artiste",
       "streams": 0
     },
     {
       "pos": 34,
-      "name": "Aya Nakamura",
+      "name": "Damso",
       "genres": "Artiste",
       "streams": 0
     },
@@ -928,25 +928,25 @@
     },
     {
       "pos": 38,
-      "name": "Werenoi",
-      "genres": "Artiste",
-      "streams": 0
-    },
-    {
-      "pos": 39,
       "name": "Kaaris",
       "genres": "Artiste",
       "streams": 0
     },
     {
+      "pos": 39,
+      "name": "Werenoi",
+      "genres": "Artiste",
+      "streams": 0
+    },
+    {
       "pos": 40,
-      "name": "Kiff No Beat",
+      "name": "Dydy Yeman",
       "genres": "Artiste",
       "streams": 0
     },
     {
       "pos": 41,
-      "name": "Dydy Yeman",
+      "name": "Kiff No Beat",
       "genres": "Artiste",
       "streams": 0
     },
@@ -982,25 +982,25 @@
     },
     {
       "pos": 47,
-      "name": "VDA",
-      "genres": "Artiste",
-      "streams": 0
-    },
-    {
-      "pos": 48,
       "name": "KeBlack",
       "genres": "Artiste",
       "streams": 0
     },
     {
+      "pos": 48,
+      "name": "VDA",
+      "genres": "Artiste",
+      "streams": 0
+    },
+    {
       "pos": 49,
-      "name": "Babi Tape",
+      "name": "L2B",
       "genres": "Artiste",
       "streams": 0
     },
     {
       "pos": 50,
-      "name": "L2B",
+      "name": "Babi Tape",
       "genres": "Artiste",
       "streams": 0
     }
