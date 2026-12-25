@@ -417,14 +417,14 @@
     },
     {
       "pos": 10,
-      "title": "DACHIBA KOUMGBA TCHAIBA",
+      "title": "IDK2",
       "artist": "Himra",
       "type": "Album",
       "mov": "="
     },
     {
       "pos": 11,
-      "title": "IDK2",
+      "title": "DACHIBA KOUMGBA TCHAIBA",
       "artist": "Himra",
       "type": "Album",
       "mov": "="
@@ -508,15 +508,15 @@
     },
     {
       "pos": 23,
-      "title": "M.I.L.S 4 (Deluxe Edition)",
-      "artist": "Ninho",
+      "title": "N'soukôh",
+      "artist": "Josey",
       "type": "Album",
       "mov": "="
     },
     {
       "pos": 24,
-      "title": "N'soukôh",
-      "artist": "Josey",
+      "title": "M.I.L.S 4 (Deluxe Edition)",
+      "artist": "Ninho",
       "type": "Album",
       "mov": "="
     },
@@ -529,22 +529,22 @@
     },
     {
       "pos": 26,
-      "title": "Rue André Bréchet",
-      "artist": "Leto",
-      "type": "Album",
-      "mov": "="
-    },
-    {
-      "pos": 27,
       "title": "Formule 7",
       "artist": "Fally Ipupa",
       "type": "Album",
       "mov": "="
     },
     {
-      "pos": 28,
+      "pos": 27,
       "title": "PLATINUM TRAPPER",
       "artist": "Wantché",
+      "type": "Album",
+      "mov": "="
+    },
+    {
+      "pos": 28,
+      "title": "Rue André Bréchet",
+      "artist": "Leto",
       "type": "Album",
       "mov": "="
     },
@@ -585,15 +585,15 @@
     },
     {
       "pos": 34,
-      "title": "Gentleman 2.0",
-      "artist": "Dadju",
+      "title": "Suprématie",
+      "artist": "Kadirov Mania",
       "type": "Album",
       "mov": "="
     },
     {
       "pos": 35,
-      "title": "Suprématie",
-      "artist": "Kadirov Mania",
+      "title": "Gentleman 2.0",
+      "artist": "Dadju",
       "type": "Album",
       "mov": "="
     },
@@ -627,15 +627,15 @@
     },
     {
       "pos": 40,
-      "title": "LIONNIMO",
-      "artist": "gbon lion, PERENIMO",
+      "title": "XX",
+      "artist": "Fally Ipupa",
       "type": "Album",
       "mov": "="
     },
     {
       "pos": 41,
-      "title": "XX",
-      "artist": "Fally Ipupa",
+      "title": "LIONNIMO",
+      "artist": "gbon lion, PERENIMO",
       "type": "Album",
       "mov": "="
     },
@@ -778,25 +778,25 @@
     },
     {
       "pos": 13,
-      "name": "Philipayne",
-      "genres": "Artiste",
-      "streams": 0
-    },
-    {
-      "pos": 14,
       "name": "La Fouine",
       "genres": "Artiste",
       "streams": 0
     },
     {
+      "pos": 14,
+      "name": "Philipayne",
+      "genres": "Artiste",
+      "streams": 0
+    },
+    {
       "pos": 15,
-      "name": "GIMS",
+      "name": "Gazo",
       "genres": "Artiste",
       "streams": 0
     },
     {
       "pos": 16,
-      "name": "Gazo",
+      "name": "GIMS",
       "genres": "Artiste",
       "streams": 0
     },
@@ -820,25 +820,25 @@
     },
     {
       "pos": 20,
-      "name": "Leto",
-      "genres": "Artiste",
-      "streams": 0
-    },
-    {
-      "pos": 21,
-      "name": "Tayc",
-      "genres": "Artiste",
-      "streams": 0
-    },
-    {
-      "pos": 22,
       "name": "Wantché",
       "genres": "Artiste",
       "streams": 0
     },
     {
-      "pos": 23,
+      "pos": 21,
+      "name": "Leto",
+      "genres": "Artiste",
+      "streams": 0
+    },
+    {
+      "pos": 22,
       "name": "Kadirov Mania",
+      "genres": "Artiste",
+      "streams": 0
+    },
+    {
+      "pos": 23,
+      "name": "Tayc",
       "genres": "Artiste",
       "streams": 0
     },
@@ -856,19 +856,19 @@
     },
     {
       "pos": 26,
-      "name": "Paulo Chakal",
-      "genres": "Artiste",
-      "streams": 0
-    },
-    {
-      "pos": 27,
       "name": "DJ Arafat",
       "genres": "Artiste",
       "streams": 0
     },
     {
-      "pos": 28,
+      "pos": 27,
       "name": "Mauvais djo",
+      "genres": "Artiste",
+      "streams": 0
+    },
+    {
+      "pos": 28,
+      "name": "Paulo Chakal",
       "genres": "Artiste",
       "streams": 0
     },
@@ -898,13 +898,13 @@
     },
     {
       "pos": 33,
-      "name": "Aya Nakamura",
+      "name": "Damso",
       "genres": "Artiste",
       "streams": 0
     },
     {
       "pos": 34,
-      "name": "Damso",
+      "name": "Aya Nakamura",
       "genres": "Artiste",
       "streams": 0
     },
@@ -922,25 +922,25 @@
     },
     {
       "pos": 37,
-      "name": "Lamoula$",
-      "genres": "Artiste",
-      "streams": 0
-    },
-    {
-      "pos": 38,
       "name": "Kaaris",
       "genres": "Artiste",
       "streams": 0
     },
     {
+      "pos": 38,
+      "name": "Lamoula$",
+      "genres": "Artiste",
+      "streams": 0
+    },
+    {
       "pos": 39,
-      "name": "Werenoi",
+      "name": "Dydy Yeman",
       "genres": "Artiste",
       "streams": 0
     },
     {
       "pos": 40,
-      "name": "Dydy Yeman",
+      "name": "Werenoi",
       "genres": "Artiste",
       "streams": 0
     },
@@ -952,25 +952,25 @@
     },
     {
       "pos": 42,
-      "name": "L'Oiseau Rare",
-      "genres": "Artiste",
-      "streams": 0
-    },
-    {
-      "pos": 43,
       "name": "Tazeboy",
       "genres": "Artiste",
       "streams": 0
     },
     {
+      "pos": 43,
+      "name": "L'Oiseau Rare",
+      "genres": "Artiste",
+      "streams": 0
+    },
+    {
       "pos": 44,
-      "name": "Tripa Gninnin",
+      "name": "Azazou Satelite",
       "genres": "Artiste",
       "streams": 0
     },
     {
       "pos": 45,
-      "name": "Azazou Satelite",
+      "name": "Tripa Gninnin",
       "genres": "Artiste",
       "streams": 0
     },
@@ -988,19 +988,19 @@
     },
     {
       "pos": 48,
-      "name": "VDA",
-      "genres": "Artiste",
-      "streams": 0
-    },
-    {
-      "pos": 49,
       "name": "L2B",
       "genres": "Artiste",
       "streams": 0
     },
     {
+      "pos": 49,
+      "name": "VDA",
+      "genres": "Artiste",
+      "streams": 0
+    },
+    {
       "pos": 50,
-      "name": "Babi Tape",
+      "name": "MD?",
       "genres": "Artiste",
       "streams": 0
     }
