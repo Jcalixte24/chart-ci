@@ -396,15 +396,15 @@
     },
     {
       "pos": 7,
-      "title": "Destin",
-      "artist": "Ninho",
+      "title": "IDK2",
+      "artist": "Himra",
       "type": "Album",
       "mov": "="
     },
     {
       "pos": 8,
-      "title": "IDK2",
-      "artist": "Himra",
+      "title": "Destin",
+      "artist": "Ninho",
       "type": "Album",
       "mov": "="
     },
@@ -452,8 +452,8 @@
     },
     {
       "pos": 15,
-      "title": "BLACK OPPS",
-      "artist": "Philipayne",
+      "title": "C'est Toi Qui Vois",
+      "artist": "Josey",
       "type": "Album",
       "mov": "="
     },
@@ -466,22 +466,22 @@
     },
     {
       "pos": 17,
-      "title": "C'est Toi Qui Vois",
-      "artist": "Josey",
+      "title": "BLACK OPPS",
+      "artist": "Philipayne",
       "type": "Album",
       "mov": "="
     },
     {
       "pos": 18,
-      "title": "Jefe",
-      "artist": "Ninho",
+      "title": "BIG AKA 4 AKA KAI",
+      "artist": "Himra",
       "type": "Album",
       "mov": "="
     },
     {
       "pos": 19,
-      "title": "BIG AKA 4 AKA KAI",
-      "artist": "Himra",
+      "title": "Jefe",
+      "artist": "Ninho",
       "type": "Album",
       "mov": "="
     },
@@ -501,15 +501,15 @@
     },
     {
       "pos": 22,
-      "title": "IN INFINITUM",
-      "artist": "SDM",
+      "title": "Ipséité",
+      "artist": "Damso",
       "type": "Album",
       "mov": "="
     },
     {
       "pos": 23,
-      "title": "Ipséité",
-      "artist": "Damso",
+      "title": "PLATINUM TRAPPER",
+      "artist": "Wantché",
       "type": "Album",
       "mov": "="
     },
@@ -522,29 +522,29 @@
     },
     {
       "pos": 25,
-      "title": "PLATINUM TRAPPER",
-      "artist": "Wantché",
+      "title": "IN INFINITUM",
+      "artist": "SDM",
       "type": "Album",
       "mov": "="
     },
     {
       "pos": 26,
+      "title": "1X",
+      "artist": "Himra",
+      "type": "Album",
+      "mov": "="
+    },
+    {
+      "pos": 27,
       "title": "74Block",
       "artist": "LA B7",
       "type": "Album",
       "mov": "="
     },
     {
-      "pos": 27,
+      "pos": 28,
       "title": "M.I.L.S 4 (Deluxe Edition)",
       "artist": "Ninho",
-      "type": "Album",
-      "mov": "="
-    },
-    {
-      "pos": 28,
-      "title": "1X",
-      "artist": "Himra",
       "type": "Album",
       "mov": "="
     },
@@ -578,15 +578,15 @@
     },
     {
       "pos": 33,
-      "title": "Poison Ou Antidote",
-      "artist": "Dadju",
+      "title": "Suprématie",
+      "artist": "Kadirov Mania",
       "type": "Album",
       "mov": "="
     },
     {
       "pos": 34,
-      "title": "Suprématie",
-      "artist": "Kadirov Mania",
+      "title": "Poison Ou Antidote",
+      "artist": "Dadju",
       "type": "Album",
       "mov": "="
     },
@@ -606,22 +606,22 @@
     },
     {
       "pos": 37,
+      "title": "XX",
+      "artist": "Fally Ipupa",
+      "type": "Album",
+      "mov": "="
+    },
+    {
+      "pos": 38,
       "title": "M.I.L.S 4",
       "artist": "Ninho",
       "type": "Album",
       "mov": "="
     },
     {
-      "pos": 38,
+      "pos": 39,
       "title": "MÉTAMORPHOSE",
       "artist": "SK 07",
-      "type": "Album",
-      "mov": "="
-    },
-    {
-      "pos": 39,
-      "title": "XX",
-      "artist": "Fally Ipupa",
       "type": "Album",
       "mov": "="
     },
@@ -730,13 +730,13 @@
     },
     {
       "pos": 5,
-      "name": "TRK.",
+      "name": "AsapJo",
       "genres": "Artiste",
       "streams": 0
     },
     {
       "pos": 6,
-      "name": "AsapJo",
+      "name": "TRK.",
       "genres": "Artiste",
       "streams": 0
     },
@@ -748,13 +748,13 @@
     },
     {
       "pos": 8,
-      "name": "Dadju",
+      "name": "LA B7",
       "genres": "Artiste",
       "streams": 0
     },
     {
       "pos": 9,
-      "name": "LA B7",
+      "name": "Dadju",
       "genres": "Artiste",
       "streams": 0
     },
@@ -838,13 +838,13 @@
     },
     {
       "pos": 23,
-      "name": "Tayc",
+      "name": "Suspect 95",
       "genres": "Artiste",
       "streams": 0
     },
     {
       "pos": 24,
-      "name": "Suspect 95",
+      "name": "Tayc",
       "genres": "Artiste",
       "streams": 0
     },
@@ -910,19 +910,19 @@
     },
     {
       "pos": 35,
-      "name": "Aya Nakamura",
-      "genres": "Artiste",
-      "streams": 0
-    },
-    {
-      "pos": 36,
       "name": "KAGE",
       "genres": "Artiste",
       "streams": 0
     },
     {
-      "pos": 37,
+      "pos": 36,
       "name": "Kaaris",
+      "genres": "Artiste",
+      "streams": 0
+    },
+    {
+      "pos": 37,
+      "name": "Aya Nakamura",
       "genres": "Artiste",
       "streams": 0
     },
@@ -964,13 +964,13 @@
     },
     {
       "pos": 44,
-      "name": "L'Oiseau Rare",
+      "name": "BadX55",
       "genres": "Artiste",
       "streams": 0
     },
     {
       "pos": 45,
-      "name": "BadX55",
+      "name": "L'Oiseau Rare",
       "genres": "Artiste",
       "streams": 0
     },
@@ -982,25 +982,25 @@
     },
     {
       "pos": 47,
-      "name": "Tripa Gninnin",
-      "genres": "Artiste",
-      "streams": 0
-    },
-    {
-      "pos": 48,
       "name": "KeBlack",
       "genres": "Artiste",
       "streams": 0
     },
     {
-      "pos": 49,
+      "pos": 48,
       "name": "L2B",
       "genres": "Artiste",
       "streams": 0
     },
     {
+      "pos": 49,
+      "name": "Tripa Gninnin",
+      "genres": "Artiste",
+      "streams": 0
+    },
+    {
       "pos": 50,
-      "name": "VDA",
+      "name": "Jr La Melo",
       "genres": "Artiste",
       "streams": 0
     }
