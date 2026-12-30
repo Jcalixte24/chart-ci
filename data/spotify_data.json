@@ -417,15 +417,15 @@
     },
     {
       "pos": 10,
-      "title": "2026 Golden Run",
-      "artist": "TRK.",
+      "title": "XX : Délirium",
+      "artist": "Fally Ipupa",
       "type": "Album",
       "mov": "="
     },
     {
       "pos": 11,
-      "title": "XX : Délirium",
-      "artist": "Fally Ipupa",
+      "title": "2026 Golden Run",
+      "artist": "TRK.",
       "type": "Album",
       "mov": "="
     },
@@ -445,29 +445,29 @@
     },
     {
       "pos": 14,
-      "title": "NEWSTALGIA",
-      "artist": "KRM",
-      "type": "Album",
-      "mov": "="
-    },
-    {
-      "pos": 15,
       "title": "C'est Toi Qui Vois",
       "artist": "Josey",
       "type": "Album",
       "mov": "="
     },
     {
+      "pos": 15,
+      "title": "NEWSTALGIA",
+      "artist": "KRM",
+      "type": "Album",
+      "mov": "="
+    },
+    {
       "pos": 16,
-      "title": "C'EST PAS UN JEU",
-      "artist": "Himra, Mauvais djo",
+      "title": "BIG AKA 4 AKA KAI",
+      "artist": "Himra",
       "type": "Album",
       "mov": "="
     },
     {
       "pos": 17,
-      "title": "BIG AKA 4 AKA KAI",
-      "artist": "Himra",
+      "title": "C'EST PAS UN JEU",
+      "artist": "Himra, Mauvais djo",
       "type": "Album",
       "mov": "="
     },
@@ -522,15 +522,15 @@
     },
     {
       "pos": 25,
-      "title": "IN INFINITUM",
-      "artist": "SDM",
+      "title": "1X",
+      "artist": "Himra",
       "type": "Album",
       "mov": "="
     },
     {
       "pos": 26,
-      "title": "1X",
-      "artist": "Himra",
+      "title": "IN INFINITUM",
+      "artist": "SDM",
       "type": "Album",
       "mov": "="
     },
@@ -669,29 +669,29 @@
     },
     {
       "pos": 46,
+      "title": "ABOBOLAIS MIGNON",
+      "artist": "BadX55",
+      "type": "Album",
+      "mov": "="
+    },
+    {
+      "pos": 47,
       "title": "BDLM VOL.1",
       "artist": "Tiakola",
       "type": "Album",
       "mov": "="
     },
     {
-      "pos": 47,
+      "pos": 48,
       "title": "WAWA",
       "artist": "Kodes, Himra",
       "type": "Album",
       "mov": "="
     },
     {
-      "pos": 48,
+      "pos": 49,
       "title": "Youyou Oplus",
       "artist": "Ks Bloom",
-      "type": "Album",
-      "mov": "="
-    },
-    {
-      "pos": 49,
-      "title": "ABOBOLAIS MIGNON",
-      "artist": "BadX55",
       "type": "Album",
       "mov": "="
     },
@@ -838,13 +838,13 @@
     },
     {
       "pos": 23,
-      "name": "Leto",
+      "name": "Tayc",
       "genres": "Artiste",
       "streams": 0
     },
     {
       "pos": 24,
-      "name": "Tayc",
+      "name": "Leto",
       "genres": "Artiste",
       "streams": 0
     },
@@ -868,13 +868,13 @@
     },
     {
       "pos": 28,
-      "name": "JP N'DA",
+      "name": "BadX55",
       "genres": "Artiste",
       "streams": 0
     },
     {
       "pos": 29,
-      "name": "Paulo Chakal",
+      "name": "JP N'DA",
       "genres": "Artiste",
       "streams": 0
     },
@@ -886,13 +886,13 @@
     },
     {
       "pos": 31,
-      "name": "GENERATION NERF",
+      "name": "Paulo Chakal",
       "genres": "Artiste",
       "streams": 0
     },
     {
       "pos": 32,
-      "name": "SDM",
+      "name": "GENERATION NERF",
       "genres": "Artiste",
       "streams": 0
     },
@@ -904,7 +904,7 @@
     },
     {
       "pos": 34,
-      "name": "Damso",
+      "name": "SDM",
       "genres": "Artiste",
       "streams": 0
     },
@@ -916,37 +916,37 @@
     },
     {
       "pos": 36,
-      "name": "Kaaris",
+      "name": "Damso",
       "genres": "Artiste",
       "streams": 0
     },
     {
       "pos": 37,
-      "name": "Aya Nakamura",
+      "name": "Kaaris",
       "genres": "Artiste",
       "streams": 0
     },
     {
       "pos": 38,
-      "name": "BadX55",
+      "name": "Aya Nakamura",
       "genres": "Artiste",
       "streams": 0
     },
     {
       "pos": 39,
-      "name": "Asake",
-      "genres": "Artiste",
-      "streams": 0
-    },
-    {
-      "pos": 40,
       "name": "Tazeboy",
       "genres": "Artiste",
       "streams": 0
     },
     {
-      "pos": 41,
+      "pos": 40,
       "name": "Lamoula$",
+      "genres": "Artiste",
+      "streams": 0
+    },
+    {
+      "pos": 41,
+      "name": "Asake",
       "genres": "Artiste",
       "streams": 0
     },
@@ -976,31 +976,31 @@
     },
     {
       "pos": 46,
-      "name": "KeBlack",
+      "name": "Lamine løssa",
       "genres": "Artiste",
       "streams": 0
     },
     {
       "pos": 47,
-      "name": "L2B",
+      "name": "KeBlack",
       "genres": "Artiste",
       "streams": 0
     },
     {
       "pos": 48,
-      "name": "Espoir 2000",
-      "genres": "Artiste",
-      "streams": 0
-    },
-    {
-      "pos": 49,
       "name": "Jr La Melo",
       "genres": "Artiste",
       "streams": 0
     },
     {
+      "pos": 49,
+      "name": "L2B",
+      "genres": "Artiste",
+      "streams": 0
+    },
+    {
       "pos": 50,
-      "name": "Lamine løssa",
+      "name": "Espoir 2000",
       "genres": "Artiste",
       "streams": 0
     }
